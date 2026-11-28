@@ -1,0 +1,69 @@
+{
+  "name": "hosteday_js",
+  "version": "0.1.0",
+  "description": "Official JavaScript & TypeScript SDK for HosteDay — REST CRUD, authentication, Laravel Reverb / Pusher v7 realtime WebSockets, push notifications, and background jobs.",
+  "keywords": [
+    "hosteday",
+    "hosteday-js",
+    "hosteday_js",
+    "sdk",
+    "typescript",
+    "realtime",
+    "pusher",
+    "reverb",
+    "laravel",
+    "websocket",
+    "baas",
+    "crud",
+    "auth",
+    "notifications",
+    "jobs"
+  ],
+  "license": "MIT",
+  "author": "HosteDay <support@hosteday.com>",
+  "homepage": "https://hosteday.com/sdks/hosteday-js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mustafa3max/hosteday-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mustafa3max/hosteday-js/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "bin": {
+    "hosteday-setup": "./bin/hosteday-setup.js"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run typecheck && npm run test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

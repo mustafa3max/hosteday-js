@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+hosteday_config.json
+firebase-config.json
+.hosteday_session.json
+.hosteday_web_session.json
+.hosteday_prefs.json
+*.log
+*.tgz
+.DS_Store
